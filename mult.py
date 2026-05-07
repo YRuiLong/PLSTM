@@ -51,7 +51,7 @@ parser.add_argument('--train_test_ratio', type=float, default=0.2)
 parser.add_argument('--random_state', type=int, default=34)
 parser.add_argument('--use_noise', action='store_true',  # 噪声开关
                    help='启用训练时高斯噪声,store_true')
-parser.add_argument('--sigma', type=float, default=1,  # 噪声强度
+parser.add_argument('--sigma', type=float, default=0.05,  # 噪声强度
                    help='高斯噪声标准差（默认0.1）')
 
 # 在parser.add_argument部分新增
